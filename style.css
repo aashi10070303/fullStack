@@ -131,3 +131,13 @@ footer a {
     text-align: center;
   }
 }
+
+/* Category tag on course cards */
+.tag {
+  display: inline-block;
+  background-color: #e8f0fe;
+  color: #0d47a1;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+}
