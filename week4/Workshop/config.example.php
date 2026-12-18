@@ -1,5 +1,5 @@
 <?php
-// Copy this file to config.php and enter your own database details.
+
 
 if (PHP_SAPI === 'cli-server') {
     $host = '127.0.0.1;port=3307';
