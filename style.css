@@ -1,0 +1,319 @@
+/* Basic styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+img, video {
+  max-width: 100%;
+}
+
+a {
+  color: #1a73e8;
+}
+
+/* Header */
+header {
+  background-color: #1a73e8;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navigation - Flexbox */
+nav {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  background-color: #0d47a1;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: #1a73e8;
+}
+
+/* Main layout - CSS Grid */
+.layout {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+section, aside {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Cards - Flexbox */
+.cards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 15px;
+}
+
+.card {
+  flex: 1 1 180px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.card:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Figure */
+figure {
+  margin: 0 0 20px 0;
+}
+
+figcaption {
+  font-style: italic;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Footer - CSS Grid */
+footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  background-color: #222;
+  color: white;
+  padding: 20px;
+}
+
+footer a {
+  color: #8ab4f8;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+
+  footer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+/* Category tag on course cards */
+.tag {
+  display: inline-block;
+  background-color: #e8f0fe;
+  color: #0d47a1;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+/* ===== Week 4: pages with no sidebar ===== */
+.container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* Search form */
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Forms */
+form input[type="text"],
+form input[type="number"],
+form input[type="password"],
+form input[type="search"],
+form select,
+form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+form label + input,
+form label + select,
+form label + textarea {
+  width: 100%;
+  max-width: 500px;
+}
+
+button {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #0d47a1;
+}
+
+/* Messages */
+.errors, .error {
+  background-color: #fdecea;
+  color: #b71c1c;
+  border: 1px solid #f5c6cb;
+  border-radius: 5px;
+  padding: 10px 10px 10px 30px;
+}
+
+.error {
+  padding-left: 10px;
+}
+
+/* Card links and preview */
+.actions a {
+  margin-right: 10px;
+}
+
+.preview {
+  max-width: 200px;
+  border-radius: 5px;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 20px;
+}
+
+.pagination a,
+.pagination .current {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.pagination .current {
+  background-color: #1a73e8;
+  color: white;
+  border-color: #1a73e8;
+}
+
+/* Course cards and search button */
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.search-form button {
+  margin-top: 0;
+}
+
+/* Welcome and learning sections */
+.welcome-panel {
+  text-align: center;
+  padding: 28px 20px;
+}
+
+.welcome-link {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 9px 16px;
+  border-radius: 5px;
+  background: #1a73e8;
+  color: #fff;
+  text-decoration: none;
+}
+
+.welcome-link:hover {
+  background: #0d47a1;
+}
+
+.resource-cards .card {
+  min-width: 220px;
+}
+
+.resource-cards summary {
+  color: #0d47a1;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.media-card {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.media-card video,
+.media-card audio {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.media-card input[type="file"] {
+  display: block;
+  max-width: 100%;
+  margin-top: 10px;
+}
+
+@media (max-width: 700px) {
+  .media-grid {
+    grid-template-columns: 1fr;
+  }
+}
